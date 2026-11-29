@@ -2339,6 +2339,16 @@
       "assists": 0,
       "teamGoalsFor": 0,
       "teamGoalsAgainst": 5
+    },
+    {
+      "date": "2026-11-29",
+      "team": "United U14",
+      "opponent": "Unicorn Power",
+      "player": "Ellie",
+      "goals": 0,
+      "assists": 0,
+      "teamGoalsFor": 0,
+      "teamGoalsAgainst": 1
     }
   ]
 }
