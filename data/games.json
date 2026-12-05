@@ -2369,6 +2369,16 @@
       "assists": 0,
       "teamGoalsFor": 6,
       "teamGoalsAgainst": 1
+    },
+    {
+      "date": "2026-12-05",
+      "team": "ISC U14 Indoor",
+      "opponent": "Copley Cosmos U14B",
+      "player": "Ellie",
+      "goals": 0,
+      "assists": 0,
+      "teamGoalsFor": null,
+      "teamGoalsAgainst": null
     }
   ]
 }
