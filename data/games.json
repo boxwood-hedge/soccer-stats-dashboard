@@ -2359,6 +2359,16 @@
       "assists": 0,
       "teamGoalsFor": 1,
       "teamGoalsAgainst": 0
+    },
+    {
+      "date": "2026-12-05",
+      "team": "ISC U12 Indoor",
+      "opponent": "Revere Rebels U11B",
+      "player": "Lilly",
+      "goals": 0,
+      "assists": 0,
+      "teamGoalsFor": 6,
+      "teamGoalsAgainst": 1
     }
   ]
 }
