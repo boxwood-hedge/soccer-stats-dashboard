@@ -2389,6 +2389,16 @@
       "assists": 0,
       "teamGoalsFor": 1,
       "teamGoalsAgainst": 0
+    },
+    {
+      "date": "2026-12-05",
+      "team": "United U14",
+      "opponent": "Brunswick Misfits",
+      "player": "Ellie",
+      "goals": 2,
+      "assists": 0,
+      "teamGoalsFor": 3,
+      "teamGoalsAgainst": 0
     }
   ]
 }
