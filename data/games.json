@@ -2419,6 +2419,16 @@
       "assists": 0,
       "teamGoalsFor": 7,
       "teamGoalsAgainst": 2
+    },
+    {
+      "date": "2026-12-12",
+      "team": "ISC U12 Indoor",
+      "opponent": "AUSC 2016 Orange",
+      "player": "Lilly",
+      "goals": 0,
+      "assists": 0,
+      "teamGoalsFor": 4,
+      "teamGoalsAgainst": 2
     }
   ]
 }
