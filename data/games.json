@@ -2459,6 +2459,16 @@
       "assists": 0,
       "teamGoalsFor": 5,
       "teamGoalsAgainst": 3
+    },
+    {
+      "date": "2026-12-13",
+      "team": "United U14",
+      "opponent": "Copley Cosmos",
+      "player": "Ellie",
+      "goals": 1,
+      "assists": 0,
+      "teamGoalsFor": 2,
+      "teamGoalsAgainst": 2
     }
   ]
 }
