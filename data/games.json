@@ -2469,6 +2469,16 @@
       "assists": 0,
       "teamGoalsFor": 2,
       "teamGoalsAgainst": 2
+    },
+    {
+      "date": "2026-12-19",
+      "team": "ISC U14 Indoor",
+      "opponent": "Soccer Ninjas",
+      "player": "Ellie",
+      "goals": 0,
+      "assists": 0,
+      "teamGoalsFor": 1,
+      "teamGoalsAgainst": 7
     }
   ]
 }
